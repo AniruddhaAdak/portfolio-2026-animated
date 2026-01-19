@@ -1,0 +1,8 @@
+{
+  "name": "Aniruddha Adak - Portfolio",
+  "description": "An ultra-modern, animated developer portfolio for Aniruddha Adak featuring neon accents, parallax scrolling, and an AI-powered chat assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
